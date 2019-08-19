@@ -12,6 +12,7 @@ All best practices described by the following communities are formally adopted i
 
 * [GoCodeReviewComments](https://github.com/golang/go/wiki/CodeReviewComments)
 * [Effective Go](https://golang.org/doc/effective_go.html)
+* [Dave Cheney](https://dave.cheney.net/)
 
 ## Exceptions
 
